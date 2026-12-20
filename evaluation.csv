@@ -1,0 +1,10 @@
+error,planted,one source,two sources
+bonus not applied,1,1,1
+decimal shift,4,4,4
+inverted FX quote,2,2,2
+missing,4,4,4
+slightly wrong,6,2,6
+stuck price,12,8,10
+swapped digits,5,1,4
+zero price,3,3,3
+Total,37,25,34

@@ -1,0 +1,81 @@
+date,instrument,asset_class,check,priority,detail
+2026-09-03,USDJPY,FX,Large move,Medium,-2.14% vs previous close 158.79.
+2026-09-04,610GS2031,G-Sec,Large move,Medium,-2.99% vs previous close 99.99.
+2026-09-07,610GS2031,G-Sec,Large move,Medium,+3.08% vs previous close 97.00.
+2026-09-08,USDJPY,FX,Large move,Medium,-1.20% vs previous close 156.11.
+2026-09-11,610GS2031,G-Sec,Stale price,Medium,same price 99.99 for 5 days or more
+2026-09-21,USDHKD,FX,Stale price,Medium,same price 7.8456 for 3 days or more
+2026-09-23,610GS2031,G-Sec,Stale price,Medium,same price 99.99 for 5 days or more
+2026-09-24,610GS2031,G-Sec,Stale price,Medium,same price 99.99 for 5 days or more
+2026-09-24,726GS2032,G-Sec,Large move,Medium,+5.00% vs previous close 102.00.
+2026-09-24,POLICYBZR,Equity,Large move,Medium,-36.00% vs previous close 1886.30.
+2026-09-25,610GS2031,G-Sec,Stale price,Medium,same price 99.99 for 5 days or more
+2026-09-25,726GS2032,G-Sec,Large move,Medium,-2.86% vs previous close 107.10.
+2026-09-25,USDJPY,FX,Large move,Medium,-1.09% vs previous close 158.92.
+2026-09-28,610GS2031,G-Sec,Large move,Medium,-2.94% vs previous close 99.99.
+2026-09-30,610GS2031,G-Sec,Large move,Medium,+2.84% vs previous close 97.00.
+2026-10-01,610GS2031,G-Sec,Source mismatch,Medium,vendor 99.75 vs official 97.13 (+2.70%)
+2026-10-01,726GS2032,G-Sec,Source mismatch,Medium,vendor 102.0 vs official 100.01 (+1.99%)
+2026-10-01,EURUSD,FX,Large move,Medium,-1.00% vs previous close 1.13.
+2026-10-01,POLICYBZR,Equity,Large move,Medium,-7.89% vs previous close 1063.90.
+2026-10-01,TECHM26DECFUT,Future,Futures basis,Medium,price 1519.9 vs fair value 1557.30 (-2.40%)
+2026-10-05,610GS2031,G-Sec,Large move,Medium,+2.70% vs previous close 97.13.
+2026-10-05,TECHM26DECFUT,Future,Futures basis,Medium,price 1521.1 vs fair value 1559.15 (-2.44%)
+2026-10-05,USDCNY,FX,Stale price,Medium,same price 6.7038 for 3 days or more
+2026-10-06,TECHM26DECFUT,Future,Futures basis,Medium,price 1502.5 vs fair value 1527.01 (-1.60%)
+2026-10-06,USDCNY,FX,Stale price,Medium,same price 6.7038 for 3 days or more
+2026-10-07,USDCNY,FX,Stale price,Medium,same price 6.7038 for 3 days or more
+2026-10-08,364D070127,T-Bill,Yield out of range,Medium,price 97.8 implies a yield of 9.02%
+2026-10-08,610GS2031,G-Sec,Large move,Medium,-3.51% vs previous close 99.49.
+2026-10-08,TECHM26DECFUT,Future,Futures basis,Medium,price 1491.3 vs fair value 1518.05 (-1.76%)
+2026-10-12,TECHM26DECFUT,Future,Futures basis,Medium,price 1465.2 vs fair value 1491.43 (-1.76%)
+2026-10-13,TECHM26DECFUT,Future,Futures basis,Medium,price 1538.5 vs fair value 1564.66 (-1.67%)
+2026-10-13,USDINR,FX,Large move,Medium,-1.50% vs previous close 96.73.
+2026-10-15,TECHM26DECFUT,Future,Futures basis,Medium,price 1641.0 vs fair value 1672.04 (-1.86%)
+2026-10-16,TECHM,Equity,Large move,Medium,+8.48% vs previous close 1650.00.
+2026-10-16,TECHM26DECFUT,Future,Large move,Medium,+8.07% vs previous close 1642.70.
+2026-10-16,TECHM26DECFUT,Future,Futures basis,Medium,price 1775.2 vs fair value 1813.59 (-2.12%)
+2026-10-19,TECHM26DECFUT,Future,Futures basis,Medium,price 1768.7 vs fair value 1801.59 (-1.83%)
+2026-10-21,92GS2030,G-Sec,Source mismatch,Medium,vendor 109.49 vs official 108.32 (+1.08%)
+2026-10-21,TECHM26DECFUT,Future,Futures basis,Medium,price 1816.0 vs fair value 1857.24 (-2.22%)
+2026-10-22,TECHM26DECFUT,Future,Futures basis,Medium,price 1798.9 vs fair value 1851.25 (-2.83%)
+2026-10-23,364D280527,T-Bill,Large move,Medium,+1.04% vs previous close 95.39.
+2026-10-23,610GS2031,G-Sec,Large move,Medium,+4.93% vs previous close 99.30.
+2026-10-23,INFY26DECFUT,Future,Source mismatch,Medium,vendor 1136.2 vs official 1148.85 (-1.10%)
+2026-10-23,INFY26DECFUT,Future,Futures basis,Medium,price 1136.2 vs fair value 1167.57 (-2.69%)
+2026-10-26,610GS2031,G-Sec,Large move,Medium,+5.00% vs previous close 104.20.
+2026-10-26,610GS2031,G-Sec,Yield out of range,Medium,price 109.41 implies a yield of 4.29%
+2026-10-27,610GS2031,G-Sec,Yield out of range,Medium,price 112.0 implies a yield of 3.71%
+2026-10-28,610GS2031,G-Sec,Yield out of range,Medium,price 110.0 implies a yield of 4.16%
+2026-10-30,610GS2031,G-Sec,Yield out of range,Medium,price 108.9 implies a yield of 4.41%
+2026-10-30,91D241226,T-Bill,Yield out of range,Medium,price 99.75 implies a yield of 1.66%
+2026-11-02,610GS2031,G-Sec,Large move,Medium,+2.85% vs previous close 108.90.
+2026-11-02,610GS2031,G-Sec,Yield out of range,Medium,price 112.0 implies a yield of 3.73%
+2026-11-02,RELIANCE,Equity,Large move,Medium,+11.60% vs previous close 1164.90.
+2026-11-02,RELIANCE26DECFUT,Future,Source mismatch,Medium,vendor 1307.8 vs official 1293.6 (+1.10%)
+2026-11-02,RELIANCE26DECFUT,Future,Large move,Medium,+10.98% vs previous close 1178.40.
+2026-11-03,610GS2031,G-Sec,Large move,Medium,-5.00% vs previous close 112.00.
+2026-11-04,610GS2031,G-Sec,Large move,Medium,-5.00% vs previous close 106.40.
+2026-11-06,610GS2031,G-Sec,Large move,Medium,-4.68% vs previous close 101.08.
+2026-11-09,610GS2031,G-Sec,Large move,Medium,+4.91% vs previous close 96.35.
+2026-11-11,610GS2031,G-Sec,Large move,Medium,+5.00% vs previous close 101.08.
+2026-11-12,POLICYBZR,Equity,Large move,Medium,+7.59% vs previous close 976.00.
+2026-11-16,610GS2031,G-Sec,Large move,Medium,-3.80% vs previous close 105.07.
+2026-11-17,91D140127,T-Bill,Yield out of range,Medium,price 98.49 implies a yield of 9.65%
+2026-11-19,MARUTI,Equity,Large move,Medium,+7.58% vs previous close 12632.00.
+2026-11-20,610GS2031,G-Sec,Large move,Medium,+4.87% vs previous close 101.08.
+2026-11-23,610GS2031,G-Sec,Large move,Medium,-4.25% vs previous close 106.00.
+2026-11-23,91D140127,T-Bill,Large move,Medium,-2.00% vs previous close 98.87.
+2026-11-23,91D140127,T-Bill,Yield out of range,Medium,price 96.89 implies a yield of 22.53%
+2026-11-23,91D241226,T-Bill,Yield out of range,Medium,price 99.22 implies a yield of 9.26%
+2026-11-23,APLAPOLLO,Equity,Large move,Medium,-21.29% vs previous close 2121.60.
+2026-11-23,TATASTEEL,Equity,Large move,Medium,-8.43% vs previous close 178.00.
+2026-11-25,91D241226,T-Bill,Yield out of range,Medium,price 99.23 implies a yield of 9.77%
+2026-11-25,APLAPOLLO,Equity,Large move,Medium,-11.62% vs previous close 1670.00.
+2026-11-26,610GS2031,G-Sec,Large move,Medium,+2.86% vs previous close 101.50.
+2026-11-27,91D140127,T-Bill,Large move,Medium,+1.99% vs previous close 96.89.
+2026-11-27,91D140127,T-Bill,Yield out of range,Medium,price 98.82 implies a yield of 9.08%
+2026-11-30,91D241226,T-Bill,Yield out of range,Medium,price 99.75 implies a yield of 3.81%
+2026-11-30,TECHM26DECFUT,Future,Futures basis,Medium,price 929.4 vs fair value 955.41 (-2.72%)
+2026-12-04,610GS2031,G-Sec,Large move,Medium,-2.50% vs previous close 104.40.
+2026-12-10,610GS2031,G-Sec,Large move,Medium,+2.60% vs previous close 101.75.
